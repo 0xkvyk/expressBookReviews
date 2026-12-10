@@ -1,0 +1,3 @@
+curl -sS -X POST http://localhost:5000/register -H Content-Type:\ application/json -d \{\"username\":\"reader01\"\,\"password\":\"BookTest2026\!\"\} 
+
+{"message":"Customer successfully registered.","username":"reader01"}

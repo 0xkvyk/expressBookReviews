@@ -1,0 +1,7 @@
+curl -sS -X DELETE http://localhost:5000/customer/auth/review/1 -b /tmp/tmp.0CnPDlMsF3/reader01.cookies 
+
+{"message":"Book review successfully deleted.","isbn":"1","title":"Things Fall Apart","username":"reader01","reviews":{}}
+
+VERIFY REVIEW DELETION
+curl -sS http://localhost:5000/review/1
+{"message":"No reviews found for this book."}

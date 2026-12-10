@@ -1,0 +1,13 @@
+curl -sS -X PUT http://localhost:5000/customer/auth/review/1\?review=An%20excellent%20and%20engaging%20book. -b /tmp/tmp.0CnPDlMsF3/reader01.cookies 
+
+{"message":"Book review successfully added.","isbn":"1","title":"Things Fall Apart","username":"reader01","reviews":{"reader01":"An excellent and engaging book."}}
+
+MODIFY EXISTING REVIEW
+
+curl -sS -X PUT http://localhost:5000/customer/auth/review/1\?review=A%20thought-provoking%20book.%20Highly%20recommended. -b /tmp/tmp.0CnPDlMsF3/reader01.cookies 
+
+{"message":"Book review successfully modified.","isbn":"1","title":"Things Fall Apart","username":"reader01","reviews":{"reader01":"A thought-provoking book. Highly recommended."}}
+
+VERIFY UPDATED REVIEW
+curl -sS http://localhost:5000/review/1
+{"reader01":"A thought-provoking book. Highly recommended."}

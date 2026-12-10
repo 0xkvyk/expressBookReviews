@@ -1,0 +1,3 @@
+curl -sS -X POST http://localhost:5000/customer/login -H Content-Type:\ application/json -d \{\"username\":\"reader01\"\,\"password\":\"BookTest2026\!\"\} -c /tmp/tmp.0CnPDlMsF3/reader01.cookies 
+
+{"message":"Customer successfully logged in.","username":"reader01"}
